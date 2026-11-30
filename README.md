@@ -110,6 +110,12 @@ min_time=0               # ignore benchmarks faster than this (ns)
 
 **Requirements?** git, bash and Python 3.8+ (standard library only), plus your benchmark toolchain. It works on Windows, macOS and Linux.
 
+## Also see
+
+- [done-gate](https://github.com/Chokricheikh/done-gate): Claude can't say "done" until your tests, lint and typecheck pass.
+- [cpp-kit](https://github.com/Chokricheikh/cpp-kit): the C++ toolkit for Claude Code.
+- [token-doctor](https://github.com/Chokricheikh/token-doctor): find out where your Claude Code tokens go, and stop the waste.
+
 ## Contributing
 
 PRs welcome, especially for more frameworks (JMH, Catch2 benchmarks, nanobench, hyperfine, Benchmark.js). Tests:
