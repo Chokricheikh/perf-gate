@@ -115,6 +115,7 @@ min_time=0               # ignore benchmarks faster than this (ns)
 - [done-gate](https://github.com/Chokricheikh/done-gate): Claude can't say "done" until your tests, lint and typecheck pass.
 - [cpp-kit](https://github.com/Chokricheikh/cpp-kit): the C++ toolkit for Claude Code.
 - [token-doctor](https://github.com/Chokricheikh/token-doctor): find out where your Claude Code tokens go, and stop the waste.
+- [ai-cpp-kit](https://github.com/Chokricheikh/ai-cpp-kit): put a local LLM in your C++ app (tested llama.cpp engine, Qt/QML chat window, "AI really works" gate).
 
 ## Contributing
 
