@@ -1,0 +1,11 @@
+{
+  "name": "perf-gate",
+  "owner": { "name": "Chokricheikh" },
+  "plugins": [
+    {
+      "name": "perf-gate",
+      "source": "./",
+      "description": "Claude can't make your code slower without you knowing. Benchmarks vs the last commit, blocks on real regressions."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "perf-gate",
+  "version": "0.1.0",
+  "description": "Claude can't make your code slower without you knowing. Runs your benchmarks against the last commit and blocks on real regressions. Google Benchmark, criterion, Go, pytest-benchmark, BenchmarkDotNet, vitest.",
+  "author": { "name": "Chokricheikh" },
+  "homepage": "https://github.com/Chokricheikh/perf-gate",
+  "repository": "https://github.com/Chokricheikh/perf-gate",
+  "license": "MIT",
+  "keywords": ["claude-code", "performance", "benchmark", "regression", "google-benchmark", "criterion", "benchmarkdotnet", "pytest-benchmark"]
+}
