@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Chokricheikh
+# perf-gate - https://github.com/Chokricheikh/perf-gate
+
 """perf-gate: Claude can't make your code slower without you knowing.
 
 Commands:

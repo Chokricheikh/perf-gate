@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Chokricheikh
+# perf-gate - https://github.com/Chokricheikh/perf-gate
+#
 # perf-gate tests: parser unit tests, then end-to-end gate scenarios in a throwaway git repo.
 set -u
 HERE="$(cd "$(dirname "$0")" && pwd)"

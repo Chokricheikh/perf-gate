@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Chokricheikh
+# perf-gate - https://github.com/Chokricheikh/perf-gate
+#
 # Real-framework smoke tests: each builds a tiny project with real benchmarks, makes the code
 # ~4x slower, and expects the gate to block; then restores speed and expects it to pass.
 #   bash tests/real_frameworks.sh google|pytest|bdn|go ...

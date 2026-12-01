@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Chokricheikh
+# perf-gate - https://github.com/Chokricheikh/perf-gate
+
 """Unit tests for perf-gate's parsers and comparison, on real-world output samples."""
 import json
 import os
